@@ -1,47 +1,35 @@
 # Verilog-RTL-Design
 
-This repository documents my hands-on learning in digital circuit design using Verilog HDL,
-simulated and verified using Xilinx Vivado and Icarus Verilog.
+This repository documents my hands-on learning in digital circuit design using Verilog HDL, simulated and verified using Xilinx Vivado and Icarus Verilog.
 
-Rather than just writing code that works, the goal here is to understand *why* a design
-works — which is why every project includes not just the source code, but the testbench
-used to verify it, the synthesized schematic, and the simulation waveform showing the
-verified behavior.
+Rather than just writing code that works, the goal here is to understand *why* a design works. That's why the projects include Verilog source code, testbenches, synthesized schematics, and simulation waveforms wherever available.
 
-## Structure
+## Repository Structure
 
-Projects are organized by modeling style, since each style represents a different level
-of abstraction in describing hardware — a distinction that matters in real RTL design work:
+Projects are organized by Verilog modelling style, with separate folders for different approaches to describing digital circuits:
 
-- **Gate_Level_Modeling/** — circuits built directly from basic logic gates and gate
-  primitives (AND, OR, NOT, NAND, NOR, XOR, bufif0/bufif1), based on Boolean expressions
-  or specified gate-level structures. This is the lowest level of abstraction, closest
-  to the actual hardware.
-- **Dataflow_Modelling/** — circuits described using continuous assignment (`assign`)
-  statements and Verilog operators.
-- **Behavioral_Modelling/** — circuits described using procedural `always` blocks with
-  constructs like `if-else` and `case`, representing behavior at a higher level of
-  abstraction.
-- **Mini_Project/** — small complete applications (e.g., FSM-based designs) built by
-  combining these modeling techniques into a working system.
+- **Gate_Level_Modeling/** — Circuits designed using basic logic gates and Verilog gate primitives such as AND, OR, NOT, NAND, NOR, XOR and buffers.
+- **Dataflow_Modelling/** — Circuits described using continuous assignment (`assign`) statements and Verilog operators.
+- **Behavioral_Modelling/** — Circuits described using procedural `always` blocks and constructs like `if-else` and `case`.
+- **Projects/** — Small complete digital design projects, including FSM-based designs such as a Traffic Light Controller.
 
-Each folder contains its own README listing the projects inside it, and every individual
-project folder has its own README explaining the problem, the design approach taken, and
-the verified simulation result.
+Each modelling folder contains individual circuit implementations. Project documentation explains the design approach and includes simulation results where available.
 
-## Tools used
+## Tools Used
 
-- **Xilinx Vivado** — RTL design, synthesis, schematic generation, and simulation
-- **Icarus Verilog** — open-source simulation and verification
+- **Xilinx Vivado** — RTL design, synthesis, schematic generation and simulation.
+- **Icarus Verilog** — Open-source Verilog simulation.
+- **GTKWave** — Viewing and analysing simulation waveforms.
 
-## What each project folder contains
+## What You'll Find Here
 
-- Verilog source file — the RTL design
-- Testbench file — verifies correct behavior across input combinations
-- Schematic image — the synthesized circuit
-- Waveform image — the simulation output confirming correctness
+- Verilog HDL source files.
+- Testbenches for functional verification.
+- Synthesized circuit schematics.
+- Simulation waveforms.
+- Implementations using different Verilog modelling styles.
+- Combinational and sequential digital circuit designs.
 
-## About this repository
+## About This Repository
 
-This is an ongoing collection, updated as I work through new circuits and design
-techniques while studying digital electronics and RTL design.
+This is an ongoing collection of my digital design and Verilog HDL practice as I continue learning RTL design and exploring hardware design concepts.

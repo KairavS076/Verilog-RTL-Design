@@ -1,21 +1,42 @@
-# Full Subtractor
+# Full Subtractor — Gate-Level Modelling
 
-## Problem
-Design a full subtractor: 3 single-bit inputs (A, B, Bin), 2 outputs — Difference and
-Borrow-out (Bout).
+This project implements a full subtractor using Verilog HDL and gate-level modelling.
 
-## Design approach
-Implemented using gate-level modeling — built directly from basic logic gates
-based on the standard full subtractor expressions:
-- Difference = A XOR B XOR Bin
-- Bout = (NOT A · B) + (NOT A · Bin) + (B · Bin)
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 8 input combinations (A, B, Bin)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+A full subtractor performs subtraction using three single-bit inputs:
 
-## Result
-Simulation confirms the correct Difference and Borrow-out outputs are generated for
-each input combination.
+- A
+- B
+- Borrow-in (Bin)
+
+It produces two outputs:
+
+- **Difference:** The subtraction result.
+- **Borrow-out (Bout):** The borrow generated during subtraction.
+
+## Concepts Covered
+
+- Gate-level modelling
+- XOR, AND and OR gates
+- Boolean expressions
+- Binary subtraction
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+![Full Subtractor Schematic](Schematic.png)
+
+## Simulation
+
+![Full Subtractor Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

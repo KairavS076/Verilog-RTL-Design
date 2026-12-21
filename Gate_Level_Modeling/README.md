@@ -1,31 +1,62 @@
-# Gate Level Modeling
+# Gate-Level Modelling
 
-Projects implemented using gate-level modeling — built directly from basic logic
-gates and Verilog gate primitives (AND, OR, NOT, NAND, NOR, XOR, bufif0, bufif1)
-based on Boolean expressions or specified gate-level structures, rather than
-behavioral or dataflow constructs.
+This folder contains digital circuit designs implemented using **gate-level modelling in Verilog HDL**.
+
+Gate-level modelling represents digital circuits using logic gates and gate primitives to describe their hardware structure.
 
 ## Projects
 
-- **2x1_Multiplexer** — 2-to-1 multiplexer
-- **4x1_Multiplexer** — 4-to-1 multiplexer
-- **8x1_Multiplexer** — 8-to-1 multiplexer
-- **1_Bit_Comparator** — 1-bit magnitude comparator
-- **2_Bit_Comparator** — 2-bit magnitude comparator
-- **2_Bit_Binary_To_Gray** — 2-bit binary to Gray code converter
-- **3_Bit_Binary_To_Gray** — 3-bit binary to Gray code converter
-- **Half_Adder** — half adder
-- **Full_Adder** — full adder
-- **Half_Substractor** — half subtractor
-- **Full_Substractor** — full subtractor
-- **OR_Gate_Using_Nand** — OR gate implemented using only NAND gates
-- **AND_Gate_Using_Nand** — AND gate implemented using only NAND gates
-- **NOT_Gate_Using_Nand** — NOT gate implemented using only a NAND gate
-- **XOR_Gate_Using_Basic_Gates** — XOR gate implemented using AND, OR, and NOT gates
-- **RS_Latch** — RS latch built from cross-coupled NOR gates, with gate delay
-- **2x1_Mux_Using_Bufif** — 2-to-1 multiplexer using bufif0/bufif1 tristate primitives, with timing delays
-- **4_Bit_Ripple_Carry_Adder** — 4-bit ripple carry adder, built from Full Adder modules
+### 1. Multiplexers
 
-Each project folder contains its own README with the specific problem, design
-approach, and result, along with the Verilog source, testbench, schematic image,
-and waveform image.
+- [2:1 Multiplexer](./2x1_Multiplexer/)
+- [4:1 Multiplexer](./4x1_Multiplexer/)
+- [8:1 Multiplexer](./8x1_Multiplexer/)
+- [2:1 Multiplexer Using Buffers](./Mux_2x1_Using_Buffer/)
+
+### 2. Adders and Subtractors
+
+- [Half Adder](./Half_Adder/)
+- [Full Adder](./Full_Adder/)
+- [4-Bit Ripple Carry Adder](./4_Bit_Ripple_Carry_Adder/)
+- [Half Subtractor](./Half_Substractor/)
+- [Full Subtractor](./Full_Substractor/)
+
+### 3. Comparators
+
+- [1-Bit Comparator](./1_Bit_Comparator/)
+- [2-Bit Comparator](./2_Bit_Comparator/)
+
+### 4. Binary-to-Gray Code Converters
+
+- [2-Bit Binary-to-Gray Converter](./2_Bit_Binary_To_Gray/)
+- [3-Bit Binary-to-Gray Converter](./3_Bit_Binary_To_Gray/)
+
+### 5. Logic Gates Using NAND Gates
+
+- [AND Gate Using NAND](./AND_Gate_Using_Nand/)
+- [OR Gate Using NAND](./OR_Gate_Using_Nand/)
+- [NOT Gate Using NAND](./NOT_Gate_using_NAND/)
+
+### 6. Other Digital Circuits
+
+- [XOR Gate Using Basic Gates](./XOR_gate_using_basic_gates/)
+- [RS Latch](./RS_Latch/)
+
+## Concepts Covered
+
+- Gate-level modelling
+- Verilog gate primitives
+- Combinational logic circuits
+- Arithmetic circuits
+- Magnitude comparison
+- Code conversion
+- Basic sequential circuits
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This folder is part of my ongoing practice in digital circuit design and RTL development.

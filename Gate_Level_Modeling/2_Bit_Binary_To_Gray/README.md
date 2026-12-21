@@ -1,19 +1,41 @@
-# 2-Bit Binary to Gray Code Converter
+# 2-Bit Binary-to-Gray Code Converter — Gate-Level Modelling
 
-## Problem
-Convert a 2-bit binary number (B1, B0) into its equivalent 2-bit Gray code (G1, G0).
+This project converts a 2-bit binary number into its equivalent Gray code using Verilog HDL and gate-level modelling.
 
-## Design approach
-Implemented using gate-level modeling — built directly from basic logic gates
-(XOR) based on the standard binary-to-gray conversion rule:
-- G1 = B1
-- G0 = B1 XOR B0
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 4 possible binary input combinations (00, 01, 10, 11)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+Gray code is a binary numbering system in which two consecutive values differ by only one bit.
 
-## Result
-Simulation confirms the correct Gray code output is generated for each binary input combination.
+For a 2-bit binary input (B1, B0), the Gray code output (G1, G0) follows these relationships:
+
+- **G1 = B1**
+- **G0 = B1 XOR B0**
+
+## Concepts Covered
+
+- Gate-level modelling
+- XOR logic gate
+- Binary-to-Gray code conversion
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+The following image shows the synthesized circuit:
+
+![2-Bit Binary-to-Gray Schematic](Schematic.png)
+
+## Simulation
+
+The waveform demonstrates the Gray code output for different binary input combinations:
+
+![2-Bit Binary-to-Gray Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

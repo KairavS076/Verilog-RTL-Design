@@ -1,19 +1,42 @@
-# Full Adder
+# Full Adder — Gate-Level Modelling
 
-## Problem
-Design a full adder: 3 single-bit inputs (A, B, Cin), 2 outputs — Sum and Carry-out (Cout).
+This project implements a full adder using Verilog HDL and gate-level modelling.
 
-## Design approach
-Implemented using gate-level modeling — built directly from basic logic gates
-based on the standard full adder expressions:
-- Sum = A XOR B XOR Cin
-- Cout = (A AND B) OR (Cin AND (A XOR B))
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 8 input combinations (A,B,Cin)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+A full adder adds three single-bit inputs:
 
-## Result
-Simulation confirms the correct Sum and Carry-out outputs are generated for each input combination.
+- A
+- B
+- Carry-in (Cin)
+
+It produces two outputs:
+
+- **Sum:** The addition result.
+- **Carry-out (Cout):** The carry generated from the addition.
+
+## Concepts Covered
+
+- Gate-level modelling
+- XOR, AND and OR gates
+- Boolean expressions
+- Binary addition
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+![Full Adder Schematic](Schematic.png)
+
+## Simulation
+
+![Full Adder Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

@@ -1,16 +1,45 @@
 # Dataflow Modelling
 
-Projects implemented using dataflow modeling — described using continuous
-assignment (`assign`) statements and Verilog operators, rather than
-instantiating individual logic gates or using behavioral constructs.
+This folder contains digital circuit designs implemented using **dataflow modelling in Verilog HDL**.
+
+Dataflow modelling describes digital circuits using continuous assignments (`assign`) and Boolean expressions to represent the relationship between inputs and outputs.
 
 ## Projects
 
-- **2x1_Multiplexer** — 2-to-1 multiplexer
-- **4x1_Multiplexer** — 4-to-1 multiplexer
-- **8x1_Multiplexer** — 8-to-1 multiplexer
-- **1_Bit_Comparator** — 1-bit magnitude comparator
+### 1. 1-Bit Comparator
 
-Each project folder contains its own README with the specific problem, design
-approach, and result, along with the Verilog source, testbench, schematic image,
-and waveform image.
+A digital circuit that compares two 1-bit inputs.
+
+### 2. 2:1 Multiplexer
+
+Selects one of two data inputs based on a select line.
+
+### 3. 4:1 Multiplexer
+
+Selects one of four data inputs using two select lines.
+
+### 4. 8:1 Multiplexer
+
+Selects one of eight data inputs using three select lines.
+
+## Concepts Covered
+
+- Dataflow modelling
+- Continuous assignment using `assign`
+- Boolean expressions and operators
+- Combinational logic
+- Multiplexer design
+- Comparator design
+
+## Repository Contents
+
+Each project folder contains its own design resources and documentation, including available Verilog source files, testbenches, schematics and simulation waveforms.
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This folder is part of my ongoing practice in digital circuit design and RTL development.

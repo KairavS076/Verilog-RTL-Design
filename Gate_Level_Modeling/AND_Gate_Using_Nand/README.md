@@ -1,21 +1,38 @@
-# AND Gate using NAND
+# AND Gate Using NAND Gates — Gate-Level Modelling
 
-## Problem
-Implement a 2-input AND gate using only NAND gates (universal gate implementation).
+This project implements a 2-input AND gate using only NAND gates in Verilog HDL.
 
-## Design approach
-Implemented using gate-level modeling — built entirely from NAND gates:
-Y = A AND B = NAND(NAND(A,B), NAND(A,B))
+## Overview
 
-The inputs are first combined using a NAND gate, and the result is then inverted
-using a second NAND gate wired as a NOT gate (both inputs tied together).
+NAND is a universal logic gate, meaning it can be used to construct other basic logic gates.
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 4 input combinations (A,B = 00, 01, 10, 11)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+An AND gate can be implemented using two NAND gates:
 
-## Result
-Simulation confirms the output matches standard AND gate behavior for all input
-combinations, verifying the NAND-only implementation.
+- The first NAND gate combines inputs A and B.
+- The second NAND gate inverts the intermediate output.
+
+## Concepts Covered
+
+- Gate-level modelling
+- NAND as a universal gate
+- Logic gate implementation
+- Boolean expressions
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+![AND Gate Using NAND Schematic](Schematic.png)
+
+## Simulation
+
+![AND Gate Using NAND Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

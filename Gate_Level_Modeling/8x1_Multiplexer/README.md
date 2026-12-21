@@ -1,19 +1,44 @@
-# 8x1 Multiplexer
+# 8:1 Multiplexer — Gate-Level Modelling
 
-## Problem
-Design an 8-to-1 multiplexer: 8 data inputs, 3 select lines, 1 output.
-The output equals the input selected by the 3-bit select line (000 through 111).
+This project implements an 8:1 multiplexer using Verilog HDL and gate-level modelling.
 
-## Design approach
-Implemented using gate-level modeling — built directly from basic logic gates
-(AND, OR, NOT) based on the Boolean expression derived from the truth table.
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 8 select line combinations
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+An 8:1 multiplexer selects one of eight data inputs using three select lines.
 
-## Result
-Simulation confirms the output correctly switches to the selected input
-across all 8 select-line combinations.
+| Select Lines | Selected Input |
+|---|---|
+| 000 | D0 |
+| 001 | D1 |
+| 010 | D2 |
+| 011 | D3 |
+| 100 | D4 |
+| 101 | D5 |
+| 110 | D6 |
+| 111 | D7 |
+
+## Concepts Covered
+
+- Gate-level modelling
+- AND, OR and NOT gates
+- Boolean expressions
+- Multiplexer design
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+![8:1 Multiplexer Schematic](Schematic.png)
+
+## Simulation
+
+![8:1 Multiplexer Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

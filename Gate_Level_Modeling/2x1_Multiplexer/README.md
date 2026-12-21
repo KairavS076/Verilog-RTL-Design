@@ -1,19 +1,40 @@
-# 2x1 Multiplexer
+# 2:1 Multiplexer — Gate-Level Modelling
 
-## Problem
-Design a 2-to-1 multiplexer: 2 data inputs, 1 select line, 1 output.
-The output equals input A when select = 0, and input B when select = 1.
+This project implements a 2:1 multiplexer using Verilog HDL and gate-level modelling.
 
-## Design approach
-Implemented using gate-level modeling — built directly from basic logic gates
-(AND, OR, NOT) based on the Boolean expression Y = (A·~S) + (B·S).
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises both select line values
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+A 2:1 multiplexer selects one of two data inputs based on a select line.
 
-## Result
-Simulation confirms the output correctly switches between input A and
-input B based on the select line.
+- When **S = 0**, output Y follows input A.
+- When **S = 1**, output Y follows input B.
+
+## Concepts Covered
+
+- Gate-level modelling
+- AND, OR and NOT gates
+- Boolean expressions
+- Multiplexer design
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+The following image shows the synthesized circuit:
+
+![2:1 Multiplexer Schematic](Schematic.png)
+
+## Simulation
+
+The waveform demonstrates the output for both select-line values:
+
+![2:1 Multiplexer Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

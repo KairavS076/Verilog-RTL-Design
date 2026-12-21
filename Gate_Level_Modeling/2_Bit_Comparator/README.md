@@ -1,19 +1,43 @@
-# 2-Bit Comparator
+# 2-Bit Comparator — Gate-Level Modelling
 
-## Problem
-Design a 2-bit magnitude comparator: 2 two-bit inputs (A[1:0], B[1:0]), 3 outputs indicating
-whether A > B, A = B, or A < B.
+This project implements a 2-bit magnitude comparator using Verilog HDL and gate-level modelling.
 
-## Design approach
-Implemented using gate-level modeling — built directly from basic logic gates
-(AND, OR, NOT, XOR/XNOR) based on the Boolean expressions derived from the truth table,
-comparing the inputs bit by bit starting from the most significant bit.
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises input combinations across all 16 possible values of A and B
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+A 2-bit comparator compares two 2-bit binary inputs, A and B, and produces three outputs:
 
-## Result
-Simulation confirms the correct output (A>B, A=B, or A<B) is asserted for each input combination.
+- **A > B:** Indicates that A is greater than B.
+- **A = B:** Indicates that A is equal to B.
+- **A < B:** Indicates that A is less than B.
+
+The comparison considers the input values as complete 2-bit binary numbers.
+
+## Concepts Covered
+
+- Gate-level modelling
+- Basic logic gates
+- Boolean expressions
+- Magnitude comparison
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+The following image shows the synthesized circuit:
+
+![2-Bit Comparator Schematic](Schematic.png)
+
+## Simulation
+
+The waveform shows the comparator outputs for different input combinations:
+
+![2-Bit Comparator Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

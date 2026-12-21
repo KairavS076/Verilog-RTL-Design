@@ -1,20 +1,43 @@
-# 4-Bit Ripple Carry Adder
+# 4-Bit Ripple Carry Adder — Gate-Level Modelling
 
-## Problem
-Design a 4-bit ripple carry adder: two 4-bit inputs (A[3:0], B[3:0]), a carry-in (Cin),
-producing a 4-bit Sum (Sum[3:0]) and a final Carry-out (Cout).
+This project implements a 4-bit ripple carry adder using Verilog HDL and structural modelling.
 
-## Design approach
-Implemented using structural modeling — built by instantiating 4 Full Adder modules
-and chaining them together, where the carry-out of each stage feeds into the
-carry-in of the next stage.
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises multiple 4-bit input combinations, verifying sum and final carry-out
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+A 4-bit ripple carry adder adds two 4-bit binary numbers along with a carry-in input.
 
-## Result
-Simulation confirms the correct 4-bit Sum and Cout are generated for various input combinations,
-matching expected binary addition results.
+It produces:
+- A 4-bit Sum output.
+- A final Carry-out output.
+
+The design uses four Full Adder stages connected in series, where the carry output of each stage is passed to the next stage.
+
+## Concepts Covered
+
+- Structural modelling
+- Full Adder
+- Ripple carry architecture
+- Combinational logic
+- Binary addition
+- Simulation and synthesis
+
+## Schematic
+
+The following image shows the synthesized circuit:
+
+![4-Bit Ripple Carry Adder Schematic](Schematic.png)
+
+## Simulation
+
+The waveform demonstrates the addition process and resulting Sum and Carry-out:
+
+![4-Bit Ripple Carry Adder Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

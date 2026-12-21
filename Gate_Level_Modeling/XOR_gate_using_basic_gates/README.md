@@ -1,19 +1,45 @@
-# XOR Gate using Basic Gates
+# XOR Gate Using Basic Gates
 
-## Problem
-Implement a 2-input XOR gate using basic logic gates (AND, OR, NOT).
+This project demonstrates the implementation of a 2-input XOR gate using basic logic gates in Verilog HDL.
 
-## Design approach
-Implemented using gate-level modeling — built from AND, OR, and NOT gates based
-on the standard XOR expression:
-Y = A XOR B = (A · NOT B) + (NOT A · B)
+## Design Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 4 input combinations (A,B = 00, 01, 10, 11)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+The XOR gate produces a HIGH output when its two inputs are different.
 
-## Result
-Simulation confirms the output matches standard XOR gate behavior for all input
-combinations.
+The circuit is constructed using AND, OR and NOT gates through gate-level modelling.
+
+**Boolean Expression:**
+
+Y = A XOR B = (A AND NOT B) OR (NOT A AND B)
+
+## Concepts Covered
+
+- XOR gate
+- AND, OR and NOT logic gates
+- Boolean expressions
+- Gate-level modelling
+- Combinational logic
+
+## Files Included
+
+- Verilog design file
+- Testbench
+- Synthesized schematic
+- Simulation waveform
+
+## Schematic
+
+![XOR Gate Schematic](Schematic.png)
+
+## Simulation
+
+![XOR Gate Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+Part of my ongoing practice in digital circuit design and RTL development.

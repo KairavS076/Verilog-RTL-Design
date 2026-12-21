@@ -1,19 +1,43 @@
-# NOT Gate using NAND
+# NOT Gate Using NAND
 
-## Problem
-Implement a NOT gate (inverter) using only a NAND gate (universal gate implementation).
+This project demonstrates how a NOT gate can be implemented using a NAND gate, showcasing the universal gate property of NAND.
 
-## Design approach
-Implemented using gate-level modeling — a single NAND gate wired as a NOT gate by
-tying both its inputs together to the same signal:
+## Design Overview
+
+A NAND gate can function as an inverter by connecting both its inputs to the same signal.
+
+**Boolean Expression:**
+
 Y = NOT A = NAND(A, A)
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises both input values (A = 0, 1)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+## Concepts Covered
 
-## Result
-Simulation confirms the output matches standard NOT gate behavior for both input
-values, verifying the NAND-only implementation.
+- NOT gate
+- NAND as a universal gate
+- Boolean logic
+- Gate-level modelling
+- Combinational logic
+
+## Files Included
+
+- Verilog design file
+- Testbench
+- Synthesized schematic
+- Simulation waveform
+
+## Schematic
+
+![NOT Gate Schematic](Schematic.png)
+
+## Simulation
+
+![NOT Gate Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+Part of my ongoing practice in digital circuit design and RTL development.

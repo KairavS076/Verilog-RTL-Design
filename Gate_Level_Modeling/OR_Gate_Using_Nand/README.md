@@ -1,22 +1,46 @@
-# OR Gate using NAND
+# OR Gate Using NAND
 
-## Problem
-Implement a 2-input OR gate using only NAND gates (universal gate implementation).
+This project demonstrates the implementation of a 2-input OR gate using only NAND gates, highlighting the universal gate property of NAND.
 
-## Design approach
-Implemented using gate-level modeling — built entirely from NAND gates, based on
-De Morgan's theorem:
+## Design Overview
+
+The circuit uses De Morgan's theorem to construct an OR gate using three NAND gates.
+
+**Boolean Expression:**
+
 Y = A OR B = NAND(NAND(A,A), NAND(B,B))
 
-Each input is first inverted using a NAND gate wired as a NOT gate (both inputs tied
-together), and the two inverted signals are then combined using a final NAND gate.
+The inputs are first inverted using NAND gates, and the resulting signals are combined using another NAND gate.
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 4 input combinations (A,B = 00, 01, 10, 11)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+## Concepts Covered
 
-## Result
-Simulation confirms the output matches standard OR gate behavior for all input
-combinations, verifying the NAND-only implementation.
+- OR gate implementation
+- NAND as a universal gate
+- De Morgan's theorem
+- Boolean algebra
+- Gate-level modelling
+- Combinational logic
+
+## Files Included
+
+- Verilog design file
+- Testbench
+- Synthesized schematic
+- Simulation waveform
+
+## Schematic
+
+![OR Gate Schematic](Schematic.png)
+
+## Simulation
+
+![OR Gate Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+Part of my ongoing practice in digital circuit design and RTL development.

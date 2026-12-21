@@ -1,20 +1,44 @@
-# 4x1 Multiplexer
+# 4:1 Multiplexer — Gate-Level Modelling
 
-## Problem
-Design a 4-to-1 multiplexer: 4 data inputs, 2 select lines, 1 output.
-The output equals the input selected by the 2-bit select line (00, 01, 10, 11).
+This project implements a 4:1 multiplexer using Verilog HDL and gate-level modelling.
 
-## Design approach
-Implemented using gate-level modeling — the mux logic is built directly from
-basic logic gates (AND, OR, NOT) based on the Boolean expression derived from
-the truth table, rather than using behavioral constructs like case/if statements.
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 4 select line combinations
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+A 4:1 multiplexer selects one of four data inputs based on two select lines.
 
-## Result
-Simulation confirms the output correctly switches to the selected input
-across all 4 select-line combinations.
+| Select Lines | Selected Input |
+|---|---|
+| 00 | D0 |
+| 01 | D1 |
+| 10 | D2 |
+| 11 | D3 |
+
+## Concepts Covered
+
+- Gate-level modelling
+- AND, OR and NOT gates
+- Boolean expressions
+- Multiplexer design
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+The following image shows the synthesized circuit:
+
+![4:1 Multiplexer Schematic](Schematic.png)
+
+## Simulation
+
+The waveform demonstrates the output for different select-line combinations:
+
+![4:1 Multiplexer Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

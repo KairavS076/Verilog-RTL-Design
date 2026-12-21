@@ -1,22 +1,40 @@
-# 1-Bit Comparator (Dataflow Modeling)
+# 1-Bit Comparator — Dataflow Modelling
 
-## Problem
-Design a 1-bit magnitude comparator: 2 single-bit inputs (A, B), 3 outputs indicating
-whether A > B, A = B, or A < B.
+This project implements a 1-bit magnitude comparator using Verilog HDL and dataflow modelling.
 
-## Design approach
-Implemented using dataflow modeling — described using continuous assignment
-(`assign`) statements with Verilog's relational and logical operators, rather
-than instantiating individual logic gates:
-- A > B: assign gt = (A > B);
-- A < B: assign lt = (A < B);
-- A = B: assign eq = (A == B);
+## Overview
 
-## Files in this folder
-- Verilog source file — the RTL design
-- Testbench file — exercises all 4 input combinations (A,B = 00, 01, 10, 11)
-- Schematic image — synthesized circuit view
-- Waveform image — simulation output
+A 1-bit comparator compares two inputs, A and B, and produces three outputs:
 
-## Result
-Simulation confirms the correct output is asserted for each input combination.
+- **A > B:** Indicates that A is greater than B.
+- **A = B:** Indicates that A is equal to B.
+- **A < B:** Indicates that A is less than B.
+
+## Concepts Covered
+
+- Dataflow modelling
+- Continuous assignments
+- Relational and logical operators
+- Combinational logic
+- Simulation and synthesis
+
+## Schematic
+
+The following image shows the synthesized circuit:
+
+![1-Bit Comparator Schematic](Schematic.png)
+
+## Simulation
+
+The simulation waveform demonstrates the comparator outputs for different input combinations:
+
+![1-Bit Comparator Simulation](Simulation.png)
+
+## Tools Used
+
+- Verilog HDL
+- Xilinx Vivado
+
+---
+
+This project is part of my ongoing practice in digital circuit design and RTL development.

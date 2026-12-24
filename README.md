@@ -1,35 +1,83 @@
-# Verilog-RTL-Design
+# Verilog RTL Design
 
-This repository documents my hands-on learning in digital circuit design using Verilog HDL, simulated and verified using Xilinx Vivado and Icarus Verilog.
+A collection of digital circuit design implementations using **Verilog HDL**, covering different modelling styles and practical digital design projects.
 
-Rather than just writing code that works, the goal here is to understand *why* a design works. That's why the projects include Verilog source code, testbenches, synthesized schematics, and simulation waveforms wherever available.
+This repository documents my hands-on learning in RTL design, including circuit implementations, testbenches, synthesized schematics and simulation waveforms.
 
 ## Repository Structure
 
-Projects are organized by Verilog modelling style, with separate folders for different approaches to describing digital circuits:
+The repository is organized according to different Verilog modelling styles.
 
-- **Gate_Level_Modeling/** — Circuits designed using basic logic gates and Verilog gate primitives such as AND, OR, NOT, NAND, NOR, XOR and buffers.
-- **Dataflow_Modelling/** — Circuits described using continuous assignment (`assign`) statements and Verilog operators.
-- **Behavioral_Modelling/** — Circuits described using procedural `always` blocks and constructs like `if-else` and `case`.
-- **Projects/** — Small complete digital design projects, including FSM-based designs such as a Traffic Light Controller.
+| Folder | Description |
+|---|---|
+| `Gate_Level_Modeling/` | Digital circuits implemented using logic gates and gate primitives. |
+| `Dataflow_Modelling/` | Circuits described using continuous assignments and Verilog operators. |
+| `Behavioral_Modelling/` | Designs using procedural blocks, conditional statements and case statements. |
+| `Projects/` | Practical digital design projects, including FSM-based designs and RISC-V processor development. |
 
-Each modelling folder contains individual circuit implementations. Project documentation explains the design approach and includes simulation results where available.
+## Digital Design Implementations
+
+Some of the circuits implemented in this repository include:
+
+- 2:1, 4:1 and 8:1 Multiplexers
+- Half Adders and Full Adders
+- 4-bit Ripple Carry Adder
+- Half Subtractor and Full Subtractor
+- Comparators
+- Binary-to-Gray Code Converters
+- RS Latch
+- Logic gates using other gate primitives
+
+## Projects
+
+### 1. Traffic Light Controller
+
+An FSM-based traffic light controller implemented using Verilog HDL.
+
+Includes RTL design, testbench, synthesized schematic and simulation results.
+
+**Schematic**
+
+![Traffic Light Controller Schematic](Projects/Traffic_Light_Controller/Schematic.png)
+
+**Simulation**
+
+![Traffic Light Controller Simulation](Projects/Traffic_Light_Controller/Simulation.png)
+
+### 2. Modular RISC-V RV32I Processor
+
+An ongoing project focused on developing a modular RISC-V RV32I processor using Verilog HDL.
+
+The **Program Counter (PC) block** has been completed and documented.
+
+Includes:
+- RTL implementation
+- Testbench
+- Synthesized schematic
+- Simulation waveform
+
+**Program Counter – Simulation**
+
+![Program Counter Simulation](Projects/RISC_V_RV32I_Processor/Program_Counter/Simulation/Simulation_Waveform_SS.png)
+
+[Explore the RISC-V Project](Projects/RISC_V_RV32I_Processor/)
 
 ## Tools Used
 
-- **Xilinx Vivado** — RTL design, synthesis, schematic generation and simulation.
-- **Icarus Verilog** — Open-source Verilog simulation.
-- **GTKWave** — Viewing and analysing simulation waveforms.
+- **Xilinx Vivado** – RTL design, synthesis, schematic generation and simulation.
+- **Icarus Verilog** – Verilog simulation.
+- **GTKWave** – Simulation waveform viewing and analysis.
 
-## What You'll Find Here
+## Repository Contents
 
-- Verilog HDL source files.
-- Testbenches for functional verification.
-- Synthesized circuit schematics.
-- Simulation waveforms.
-- Implementations using different Verilog modelling styles.
-- Combinational and sequential digital circuit designs.
+Individual circuit folders include relevant design files and documentation, such as:
 
-## About This Repository
+- Verilog source files
+- Testbenches
+- Simulation waveforms
+- Synthesized schematics
+- README documentation
 
-This is an ongoing collection of my digital design and Verilog HDL practice as I continue learning RTL design and exploring hardware design concepts.
+## About
+
+This repository is an ongoing collection of my Verilog HDL and digital design work as I continue developing my understanding of RTL design and VLSI concepts.

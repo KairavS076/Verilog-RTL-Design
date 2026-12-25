@@ -1,25 +1,62 @@
 # Modular RISC-V RV32I Processor
 
-This repository documents my work on developing a modular RISC-V RV32I processor using Verilog HDL.
+This repository documents my work on developing a modular RISC-V RV32I processor using Verilog HDL. Each completed block is organized with its RTL design, testbench, schematic and simulation results.
 
 ## Completed Work
 
 ### 1. Program Counter (PC)
 
-The Program Counter block has been developed and documented.
+The Program Counter block has been implemented and verified.
 
 **Project resources:**
-
 - [RTL Design](Program_Counter/RTL/program_counter.v)
 - [Testbench](Program_Counter/Testbench/program_counter_tb.v)
-- [Schematic](Program_Counter/Schematic/schematic.sch)
+- [Schematic File](Program_Counter/Schematic/schematic.sch)
 - [Simulation Waveform Configuration](Program_Counter/Simulation/program_counter_tb_behav.wcfg)
 
-## Schematic
+**Schematic**
 
 ![Program Counter Schematic](Program_Counter/Schematic/Schematic_SS.png)
 
-## Simulation Result
+**Simulation Result**
 
 ![Program Counter Simulation Waveform](Program_Counter/Simulation/Simulation_Waveform_SS.png)
 
+---
+
+### 2. Instruction Memory
+
+The Instruction Memory block has been implemented and verified using a dedicated testbench.
+
+**Project resources:**
+- [RTL Design](Instruction_Memory/RTL/Instruction_Memory.v)
+- [Testbench](Instruction_Memory/Testbench/Instruction_Memory_tb.v)
+- [Schematic File](Instruction_Memory/Schematic/schematic.sch)
+- [Simulation Waveform Configuration](Instruction_Memory/Simulation/Instruction_Memory_tb_behav.wcfg)
+
+**Schematic**
+
+![Instruction Memory Schematic](Instruction_Memory/Schematic/Schematic.png)
+
+**Simulation Result**
+
+![Instruction Memory Simulation Waveform](Instruction_Memory/Simulation/Simulation_waveform.png)
+
+## Project Structure
+
+```text
+RISC_V_RV32I_Processor/
+├── Program_Counter/
+│   ├── RTL/
+│   ├── Testbench/
+│   ├── Schematic/
+│   └── Simulation/
+├── Instruction_Memory/
+│   ├── RTL/
+│   ├── Testbench/
+│   ├── Schematic/
+│   └── Simulation/
+└── README.md
+```
+
+More processor modules will be added as they are completed and verified.

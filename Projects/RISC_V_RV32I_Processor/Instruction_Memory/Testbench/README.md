@@ -4,7 +4,7 @@ This folder contains the Verilog testbench developed for the Instruction Memory 
 
 ## File Included
 
-- Instruction Memory testbench source file.
+- [Instruction_Memory_tb.v](Instruction_Memory_tb.v) — Instruction Memory testbench source.
 
 ## Purpose
 

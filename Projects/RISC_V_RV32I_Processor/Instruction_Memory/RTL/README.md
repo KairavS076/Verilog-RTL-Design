@@ -4,7 +4,7 @@ This folder contains the Verilog HDL implementation of the Instruction Memory bl
 
 ## File Included
 
-- Instruction Memory RTL source file.
+- [Instruction_Memory.v](Instruction_Memory.v) — Instruction Memory RTL source.
 
 ## Language
 

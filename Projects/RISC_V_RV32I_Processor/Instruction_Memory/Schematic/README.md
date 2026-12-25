@@ -4,9 +4,9 @@ This folder contains the schematic representation of the Instruction Memory bloc
 
 ## Files Included
 
-- Instruction Memory schematic project file.
-- Screenshot of the Instruction Memory schematic.
+- [schematic.sch](schematic.sch) — Schematic project file.
+- [Schematic.png](Schematic.png) — Schematic screenshot.
 
 ## Schematic Preview
 
-The schematic screenshot is included in this folder.
+![Instruction Memory Schematic](Schematic.png)

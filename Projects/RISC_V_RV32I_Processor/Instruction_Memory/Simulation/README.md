@@ -4,9 +4,9 @@ This folder contains the simulation results and related configuration files for 
 
 ## Files Included
 
-- Instruction Memory simulation waveform screenshot.
-- Simulation waveform configuration file.
+- [Simulation_waveform.png](Simulation_waveform.png) — Simulation waveform screenshot.
+- [Instruction_Memory_tb_behav.wcfg](Instruction_Memory_tb_behav.wcfg) — Waveform configuration file.
 
 ## Simulation Preview
 
-The simulation waveform screenshot is included in this folder.
+![Instruction Memory Simulation Waveform](Simulation_waveform.png)

@@ -1,19 +1,17 @@
 # Verilog RTL Design
 
-A collection of digital circuit design implementations using **Verilog HDL**, covering different modelling styles and practical digital design projects.
+A collection of digital circuit implementations and practical hardware design projects using **Verilog HDL**.
 
-This repository documents my hands-on learning in RTL design, including circuit implementations, testbenches, synthesized schematics and simulation waveforms.
+This repository documents my hands-on work in RTL design, including different Verilog modelling styles, testbenches, synthesized schematics and simulation waveforms.
 
 ## Repository Structure
-
-The repository is organized according to different Verilog modelling styles.
 
 | Folder | Description |
 |---|---|
 | `Gate_Level_Modeling/` | Digital circuits implemented using logic gates and gate primitives. |
 | `Dataflow_Modelling/` | Circuits described using continuous assignments and Verilog operators. |
 | `Behavioral_Modelling/` | Designs using procedural blocks, conditional statements and case statements. |
-| `Projects/` | Practical digital design projects, including FSM-based designs and RISC-V processor development. |
+| `Projects/` | Practical digital design projects and modular RISC-V processor development. |
 
 ## Digital Design Implementations
 
@@ -30,11 +28,36 @@ Some of the circuits implemented in this repository include:
 
 ## Projects
 
-### 1. Traffic Light Controller
+### 1. Modular RISC-V RV32I Processor
+
+Developing a modular RISC-V RV32I processor using Verilog HDL.
+
+**Completed and verified modules:**
+
+- Program Counter (PC)
+- Instruction Memory
+
+Each completed module includes its RTL implementation, dedicated testbench, simulation results, synthesized schematic and documentation.
+
+**Program Counter – Simulation**
+
+![Program Counter Simulation](Projects/RISC_V_RV32I_Processor/Program_Counter/Simulation/Simulation_Waveform_SS.png)
+
+**Instruction Memory – Simulation**
+
+![Instruction Memory Simulation](Projects/RISC_V_RV32I_Processor/Instruction_Memory/Simulation/Simulation_waveform.png)
+
+[Explore the RISC-V Project](Projects/RISC_V_RV32I_Processor/)
+
+### 2. Traffic Light Controller using FSM
 
 An FSM-based traffic light controller implemented using Verilog HDL.
 
-Includes RTL design, testbench, synthesized schematic and simulation results.
+Includes:
+- State transition and output control logic
+- RTL implementation and testbench
+- Synthesized schematic
+- Simulation waveform
 
 **Schematic**
 
@@ -44,23 +67,7 @@ Includes RTL design, testbench, synthesized schematic and simulation results.
 
 ![Traffic Light Controller Simulation](Projects/Traffic_Light_Controller/Simulation.png)
 
-### 2. Modular RISC-V RV32I Processor
-
-An ongoing project focused on developing a modular RISC-V RV32I processor using Verilog HDL.
-
-The **Program Counter (PC) block** has been completed and documented.
-
-Includes:
-- RTL implementation
-- Testbench
-- Synthesized schematic
-- Simulation waveform
-
-**Program Counter – Simulation**
-
-![Program Counter Simulation](Projects/RISC_V_RV32I_Processor/Program_Counter/Simulation/Simulation_Waveform_SS.png)
-
-[Explore the RISC-V Project](Projects/RISC_V_RV32I_Processor/)
+[Explore All Projects](Projects/)
 
 ## Tools Used
 
@@ -70,9 +77,9 @@ Includes:
 
 ## Repository Contents
 
-Individual circuit folders include relevant design files and documentation, such as:
+Individual circuit and project folders contain relevant files and documentation, including:
 
-- Verilog source files
+- Verilog RTL files
 - Testbenches
 - Simulation waveforms
 - Synthesized schematics
@@ -80,4 +87,4 @@ Individual circuit folders include relevant design files and documentation, such
 
 ## About
 
-This repository is an ongoing collection of my Verilog HDL and digital design work as I continue developing my understanding of RTL design and VLSI concepts.
+This repository is an ongoing collection of my Verilog HDL and digital design work as I continue developing my skills in RTL design and VLSI.

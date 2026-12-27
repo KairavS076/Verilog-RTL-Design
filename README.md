@@ -36,6 +36,7 @@ Developing a modular RISC-V RV32I processor using Verilog HDL.
 
 - Program Counter (PC)
 - Instruction Memory
+- Register File
 
 Each completed module includes its RTL implementation, dedicated testbench, simulation results, synthesized schematic and documentation.
 
@@ -46,6 +47,10 @@ Each completed module includes its RTL implementation, dedicated testbench, simu
 **Instruction Memory – Simulation**
 
 ![Instruction Memory Simulation](Projects/RISC_V_RV32I_Processor/Instruction_Memory/Simulation/Simulation_waveform.png)
+
+**Register File – Simulation**
+
+![Register File Simulation](Projects/RISC_V_RV32I_Processor/Register_File/Simulation/Simulation.png)
 
 [Explore the RISC-V Project](Projects/RISC_V_RV32I_Processor/)
 

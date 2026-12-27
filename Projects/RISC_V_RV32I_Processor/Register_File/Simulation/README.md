@@ -4,7 +4,8 @@ This folder contains the simulation waveform generated while testing the Registe
 
 ## Files Included
 
-- `Simulation_waveform.png` — Screenshot of the Register File simulation waveform.
+- `Simulation.png` — Screenshot of the Register File simulation waveform.
+- `Register_File_tb_behav.wcfg` — Vivado waveform configuration file.
 
 ## Simulation Tool
 

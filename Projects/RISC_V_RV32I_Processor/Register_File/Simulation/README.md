@@ -1,12 +1,12 @@
-# Simulation Results
+# Simulation
 
-This folder contains the simulation waveform generated while testing the Register File module.
+This folder contains the simulation results and related configuration files for the Register File block.
 
 ## Files Included
 
-- `Simulation.png` — Screenshot of the Register File simulation waveform.
-- `Register_File_tb_behav.wcfg` — Vivado waveform configuration file.
+- [Simulation.png](Simulation.png) — Simulation waveform screenshot.
+- [Register_File_tb_behav.wcfg](Register_File_tb_behav.wcfg) — Waveform configuration file.
 
-## Simulation Tool
+## Simulation Preview
 
-- Xilinx Vivado
+![Register File Simulation Waveform](Simulation.png)

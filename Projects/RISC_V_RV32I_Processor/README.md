@@ -42,6 +42,26 @@ The Instruction Memory block has been implemented and verified using a dedicated
 
 ![Instruction Memory Simulation Waveform](Instruction_Memory/Simulation/Simulation_waveform.png)
 
+---
+
+### 3. Register File
+
+The 32 × 32 Register File block has been implemented and verified using a dedicated testbench.
+
+**Project resources:**
+- [RTL Design](Register_File/RTL/Register_File.v)
+- [Testbench](Register_File/Testbench/Register_File_tb.v)
+- [Schematic File](Register_File/Schematic/schematic.sch)
+- [Simulation Waveform Configuration](Register_File/Simulation/Register_File_tb_behav.wcfg)
+
+**Schematic**
+
+![Register File Schematic](Register_File/Schematic/Schematic.png)
+
+**Simulation Result**
+
+![Register File Simulation Waveform](Register_File/Simulation/Simulation.png)
+
 ## Project Structure
 
 ```text
@@ -52,6 +72,11 @@ RISC_V_RV32I_Processor/
 │   ├── Schematic/
 │   └── Simulation/
 ├── Instruction_Memory/
+│   ├── RTL/
+│   ├── Testbench/
+│   ├── Schematic/
+│   └── Simulation/
+├── Register_File/
 │   ├── RTL/
 │   ├── Testbench/
 │   ├── Schematic/

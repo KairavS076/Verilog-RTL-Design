@@ -1,18 +1,15 @@
 # RTL Design
 
-This folder contains the Verilog HDL implementation of the 32 × 32 Register File block developed as part of the modular RISC-V RV32I processor.
+This folder contains the Verilog HDL implementation of the Register File block for the modular RISC-V RV32I processor project.
 
-## Design Overview
+## File Included
 
-- 32 registers, each 32 bits wide
-- Two independent read ports
-- Synchronous write operation
-- Write protection for register x0
-
-## Design File
-
-- `Register_File.v` — Verilog HDL implementation of the Register File.
+- [Register_File.v](Register_File.v) — Register File RTL source.
 
 ## Language
 
 - Verilog HDL
+
+## Purpose
+
+The Register File stores the processor's registers and provides two read ports and a synchronous write operation, with write protection for register x0.

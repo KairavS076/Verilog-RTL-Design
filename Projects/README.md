@@ -11,6 +11,7 @@ An ongoing project focused on developing a modular RISC-V RV32I processor using 
 **Completed and verified modules:**
 - Program Counter (PC)
 - Instruction Memory
+- Register File
 
 Each completed module includes its RTL implementation, dedicated testbench, simulation results, and documentation of its schematic and waveforms.
 

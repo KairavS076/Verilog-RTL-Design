@@ -1,13 +1,6 @@
 # Register File
 
-This folder contains the 32 × 32 Register File block developed as part of my modular RISC-V RV32I processor using Verilog HDL.
-
-## Design Features
-
-- 32 registers, each 32 bits wide
-- Two independent read ports
-- Synchronous write operation
-- Write protection for register x0
+This folder contains the Register File block developed as part of my modular RISC-V RV32I processor project using Verilog HDL.
 
 ## Project Structure
 
@@ -35,11 +28,4 @@ This folder contains the 32 × 32 Register File block developed as part of my mo
 
 ## Verification
 
-The Register File was tested using a dedicated Verilog testbench and behavioral simulation in Xilinx Vivado.
-
-The simulation was used to exercise the register read and write functionality, including the x0 write protection.
-
-## Tools Used
-
-- Verilog HDL
-- Xilinx Vivado
+The Register File block was tested using a dedicated Verilog testbench and simulated to verify its functionality.

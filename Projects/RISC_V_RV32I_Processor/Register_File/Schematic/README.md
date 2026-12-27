@@ -1,12 +1,12 @@
 # Schematic
 
-This folder contains the schematic representation of the Register File module, developed as part of the modular RISC-V RV32I processor.
+This folder contains the schematic representation of the Register File block developed for the modular RISC-V RV32I processor project.
 
 ## Files Included
 
-- `schematic.sch` — Vivado schematic project file.
-- `Schematic.png` — Screenshot of the Register File schematic.
+- [schematic.sch](schematic.sch) — Schematic project file.
+- [Schematic.png](Schematic.png) — Screenshot of the Register File schematic.
 
-## Tool Used
+## Schematic Preview
 
-- Xilinx Vivado
+![Register File Schematic](Schematic.png)

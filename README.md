@@ -2,7 +2,7 @@
 
 A collection of digital circuit implementations and practical hardware design projects using **Verilog HDL**.
 
-This repository documents my hands-on work in RTL design, including different Verilog modelling styles, testbenches, synthesized schematics and simulation waveforms.
+This repository documents my work in RTL design, including different Verilog modelling styles, testbenches, synthesized schematics and simulation results.
 
 ## Repository Structure
 
@@ -30,9 +30,9 @@ Some of the circuits implemented in this repository include:
 
 ### 1. Modular RISC-V RV32I Processor
 
-Developing a modular RISC-V RV32I processor using Verilog HDL.
+An ongoing project focused on developing a modular RISC-V RV32I processor using Verilog HDL.
 
-**Completed and verified modules:**
+**Completed modules:**
 
 - Program Counter (PC)
 - Instruction Memory
@@ -58,7 +58,7 @@ Each completed module includes its RTL implementation, dedicated testbench, simu
 
 An FSM-based traffic light controller implemented using Verilog HDL.
 
-Includes:
+**Includes:**
 - State transition and output control logic
 - RTL implementation and testbench
 - Synthesized schematic
@@ -76,9 +76,7 @@ Includes:
 
 ## Tools Used
 
-- **Xilinx Vivado** – RTL design, synthesis, schematic generation and simulation.
-- **Icarus Verilog** – Verilog simulation.
-- **GTKWave** – Simulation waveform viewing and analysis.
+- **Xilinx Vivado** – RTL design, behavioral simulation, synthesis and schematic generation.
 
 ## Repository Contents
 
@@ -93,3 +91,7 @@ Individual circuit and project folders contain relevant files and documentation,
 ## About
 
 This repository is an ongoing collection of my Verilog HDL and digital design work as I continue developing my skills in RTL design and VLSI.
+
+---
+
+*Learning through implementation, simulation and practical digital design projects.*

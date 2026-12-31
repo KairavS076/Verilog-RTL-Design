@@ -37,6 +37,7 @@ An ongoing project focused on developing a modular RISC-V RV32I processor using 
 - Program Counter (PC)
 - Instruction Memory
 - Register File
+- Immediate Generator supporting I, S, B, U and J instruction formats
 
 Each completed module includes its RTL implementation, dedicated testbench, simulation results, synthesized schematic and documentation.
 
@@ -51,6 +52,10 @@ Each completed module includes its RTL implementation, dedicated testbench, simu
 **Register File – Simulation**
 
 ![Register File Simulation](Projects/RISC_V_RV32I_Processor/Register_File/Simulation/Simulation.png)
+
+**Immediate Generator – Simulation**
+
+![Immediate Generator Simulation](Projects/RISC_V_RV32I_Processor/Immediate_Generator/Simulation/Simulation.png)
 
 [Explore the RISC-V Project](Projects/RISC_V_RV32I_Processor/)
 

@@ -4,7 +4,7 @@ This folder contains the Verilog HDL implementation of the Immediate Generator b
 
 ## File Included
 
-- `Immediate_Generator.v` — RTL source file for the Immediate Generator block.
+- [Immediate_Generator.v](Immediate_Generator.v) — Immediate Generator RTL source.
 
 ## Language
 
@@ -12,4 +12,4 @@ This folder contains the Verilog HDL implementation of the Immediate Generator b
 
 ## Purpose
 
-The Immediate Generator extracts and generates immediate values from RISC-V RV32I instructions, supporting I-type, S-type, B-type, U-type and J-type formats.
+The Immediate Generator extracts immediate values from RISC-V RV32I instructions and supports I-type, S-type, B-type, U-type and J-type instruction formats.

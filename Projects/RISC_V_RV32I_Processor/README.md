@@ -62,6 +62,26 @@ The 32 × 32 Register File block has been implemented and verified using a dedic
 
 ![Register File Simulation Waveform](Register_File/Simulation/Simulation.png)
 
+---
+
+### 4. Immediate Generator
+
+The Immediate Generator extracts and formats immediate values from 32-bit RISC-V instructions. It supports I-type, S-type, B-type, U-type and J-type immediate formats, with sign extension where required.
+
+**Project resources:**
+- [RTL Design](Immediate_Generator/RTL/Immediate_Generator.v)
+- [Testbench](Immediate_Generator/Testbench/Immediate_Generator_tb.v)
+- [Schematic File](Immediate_Generator/Schematic/schematic.sch)
+- [Simulation Waveform Configuration](Immediate_Generator/Simulation/Immediate_Generator_tb_behav.wcfg)
+
+**Schematic**
+
+![Immediate Generator Schematic](Immediate_Generator/Schematic/Schematic.png)
+
+**Simulation Result**
+
+![Immediate Generator Simulation Waveform](Immediate_Generator/Simulation/Simulation.png)
+
 ## Project Structure
 
 ```text
@@ -81,7 +101,12 @@ RISC_V_RV32I_Processor/
 │   ├── Testbench/
 │   ├── Schematic/
 │   └── Simulation/
+├── Immediate_Generator/
+│   ├── RTL/
+│   ├── Testbench/
+│   ├── Schematic/
+│   └── Simulation/
 └── README.md
 ```
 
-More processor modules will be added as they are completed and verified.
+More processor modules will be added as they are completed and documented.
